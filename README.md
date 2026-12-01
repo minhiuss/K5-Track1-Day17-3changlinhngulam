@@ -111,9 +111,9 @@ Bản đầy đủ (v1, sau 3 cuộc phỏng vấn): [conversation-guide.md](con
 ## 5. AI Support Log
 
 - Claude (Claude Code) hỗ trợ Hiếu: giải thích cấu trúc bài lab, gợi ý cách chuyển solution directive thành capability trung tính, tạo khung repo/checklist.
-- Hiếu tự viết capability trung tính (Chặng 1, mục 1); Claude chỉ nhận xét và gợi ý hướng sửa.
+- Hiếu tự viết capability trung tính (Chặng 1); Claude chỉ nhận xét và gợi ý hướng sửa.
 - Claude KHÔNG tạo dữ liệu phỏng vấn hay quote. Interview Record và các quote của Hiếu được trích từ transcript thật (`interview/2A202603402-transcript.md`, từ bản ghi `interview/2A202603402-recording.m4a`).
-- Hiếu nhờ Claude soạn nháp phần Problem Hypothesis Brief (mục Evidence, chốt giả thuyết, Parking Lot), Conversation Guide v1 và Practice Reflection của Hiếu do hết giờ. Các phần này là nháp có thể sai/hời hợt: Hiếu cần nghe lại bản ghi và sửa Reflection theo cảm nhận của mình. Claude cũng merge hai nhánh của Hoàng và Huy vào main, giữ nguyên nội dung của hai bạn.
+- Hiếu nhờ Claude soạn nháp phần Problem Hypothesis Brief (mục Evidence, chốt giả thuyết, Parking Lot), Conversation Guide v1 và Practice Reflection sau đó tự kiểm tra lại. Claude cũng merge hai nhánh của Hoàng và Huy vào main, giữ nguyên nội dung của hai bạn.
 - Antigravity hỗ trợ Hoàng (`2A202603357`): chép lời nguyên văn sang `interview/2A202603357-transcript.md`, tổng hợp facts & exact quotes từ file ghi âm thật (`interview/2A202603357-recording.m4a`) vào `interview/2A202603357-notes.md` và gợi ý nháp Practice Reflection để Hoàng rà soát lại. Toàn bộ dữ kiện, câu nói trích dẫn và lỗi phỏng vấn đều lấy từ bản thu âm thực tế, không tự bịa dữ liệu.
 - Điểm AI hời hợt/sai và cách nhóm sửa: Ban đầu khung câu hỏi nháp (Câu 1: *“họp xong chuyện gì xảy ra tiếp theo?”* và các câu ghép nhiều vế do AI hỗ trợ soạn ở v0) nghe trên giấy có vẻ ổn nhưng khi Hoàng mang đi hỏi thật thì người nghe bị khựng lại hỏi *“tức là sao bạn nhỉ?”*; nhóm đã phát hiện qua thực hành và tách lại thành câu ngắn, cụ thể hơn ở bản Conversation Guide cuối.
 - Nguyễn Quang Huy: sử dụng Gemini để tổng hợp yêu cầu từng chặng của bài lab, dùng AI để diễn đạt ý đầy đủ hơn.
