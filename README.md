@@ -47,38 +47,107 @@ Capability trung tính: sau cuộc họp, mọi người có thể biết nội 
 | 5 | Luân phiên người ghi chép + mẫu 3 dòng (việc / người / hạn) | Không AI |
 | 6 | Bot nhắc deadline theo lịch đã nhập, không cần hiểu cuộc họp | Không AI (rule-based) |
 
-## 3. Conversation Guide (phiên bản cuối)
+## 3. Conversation Guide (bản nhóm đã dùng để phỏng vấn)
 
-Bản đầy đủ (v1, sau 3 cuộc phỏng vấn): [conversation-guide.md](conversation-guide.md).
+Dưới đây là bản v0 mà cả ba thành viên mang đi phỏng vấn thật. Bản chỉnh sau phỏng vấn (v1) và lý do sửa nằm ở [conversation-guide.md](conversation-guide.md).
 
-**Big 3:**
-1. Sau họp, người nhận việc biết việc và hạn của mình bằng cách nào, và có đúng không? (hành vi)
-2. Lần gần nhất có sự cố quên hạn / làm sai / làm trùng: tốn gì, xử lý ra sao? *(câu "đáng sợ": nếu không ai kể được sự cố, pain có thể nhỏ)*
-3. Nếu đã có biên bản hoặc ghi chú chung, có ai mở lại không, vào lúc nào? *(câu "đáng sợ": nếu có mà không dùng, biên bản không phải barrier)*
+### Tiêu chí tuyển người
 
-**Story opener (v1):** "Kể mình nghe về buổi họp nhóm gần nhất của bạn. Lúc buổi họp đó kết thúc, cả nhóm đã chốt các việc cần làm tiếp theo như thế nào?"
+Chúng tôi cần nói chuyện với người đã **họp nhóm (học hoặc làm việc) trong vòng 7 ngày gần đây, rồi sau đó phải theo dõi ai làm việc gì**.
 
-**Đã sửa gì và vì sao (từ 3 cuộc phỏng vấn):**
+**Recruitment check** (chỉ để lọc người, không tính là evidence): "Trong 7 ngày gần đây bạn có họp nhóm không? Sau họp có việc nào được chia cho bạn hoặc cho người khác không?" Nếu không, cảm ơn và đổi người.
+
+### Lời mở đầu
+
+"Mình đang tìm hiểu cách các nhóm làm việc sau những buổi họp. Mình không bán hay giới thiệu gì cả, chỉ muốn nghe chuyện thật của bạn; không có câu trả lời đúng hay sai. Mình có thể ghi âm để nghe lại cho đủ ý, chỉ dùng để học, không chia sẻ công khai. Bạn đồng ý cho mình ghi âm không?" (Chỉ ghi âm khi họ đồng ý.)
+
+### 4 câu hỏi
+
+**Câu 1 – Story opener (kể câu chuyện gần nhất)**
+"Kể mình nghe về buổi họp nhóm gần nhất của bạn: họp về chuyện gì, có những ai, và họp xong thì chuyện gì xảy ra tiếp theo?"
+
+**Câu 2 – Hành vi: bạn biết việc của mình bằng cách nào?**
+"Sau buổi họp đó, làm thế nào bạn biết mình phải làm gì và hạn khi nào? Bạn đã ghi lại ở đâu, hay ai nhắn cho bạn?"
+
+**Câu 3 – Khó khăn, workaround, hậu quả (câu có thể làm giả thuyết yếu đi)**
+"Kể mình nghe lần gần nhất sau họp mà bạn hoặc ai đó không chắc ai làm việc gì, quên hạn, hoặc làm sai việc. Lúc đó bạn đã làm gì để xử lý, và việc đó mất bao lâu hoặc kéo theo hậu quả gì?"
+*Nếu họ nói chưa từng gặp chuyện như vậy: ghi lại nguyên văn. Đây là evidence cho thấy pain có thể nhỏ.*
+
+**Câu 4 – Câu "đáng sợ": biên bản có ai đọc không?**
+"Buổi họp gần nhất đó có ai ghi lại biên bản hoặc ghi chú chung không? Nếu có thì ai làm, và sau đó bạn đã mở lại nó bao nhiêu lần, vào lúc nào?"
+*Nếu không ai ghi, hoặc ghi xong không ai mở lại: giả thuyết "biên bản giúp ích" yếu đi. Không cố cứu giả thuyết.*
+
+### Probe bank (chỉ dùng khi cần đào sâu)
+
+- "Lúc đó chuyện gì xảy ra tiếp theo?"
+- "Bạn đã làm gì?"
+- "Vì sao bạn chọn cách đó?"
+- "Phần nào khó nhất?"
+- "Bạn đã thử cách nào khác chưa?"
+- "Việc đó kéo theo hậu quả gì?"
+- "Lần gần nhất trước đó là khi nào?"
+
+### Ba phản xạ khi data bắt đầu lệch
+
+| User đưa ra | Phản xạ | Cách quay lại evidence |
+|---|---|---|
+| Lời khen | Deflect | Cảm ơn ngắn rồi quay lại việc họ đang làm hiện tại |
+| Câu chung chung / lời hứa tương lai ("thường thì…", "mình sẽ…") | Anchor | "Lần gần nhất chuyện đó xảy ra là khi nào?" |
+| Ý tưởng hoặc feature request | Dig | "Điều đó giúp bạn làm được gì? Hiện tại bạn xử lý ra sao?" |
+
+### Lưu ý khi phỏng vấn
+
+- Không cho người được phỏng vấn xem solution; không nhắc "AI", "tự động ghi biên bản", "nhắc việc".
+- Không hỏi "bạn có muốn / có dùng không". Chỉ hỏi chuyện đã xảy ra.
+- Nói ít, nghe nhiều, ghi facts trước, diễn giải sau; ghi lại ít nhất một exact quote.
+- Ghi tên và cách liên lạc người được phỏng vấn (họ thử prototype ở Day 19).
+
+### Lịch sử chỉnh sửa (điền sau phỏng vấn)
 
 | Sửa gì | Vì sao |
 |---|---|
-| Story opener đổi từ "họp xong thì chuyện gì xảy ra tiếp theo?" sang câu quá khứ neo vào lúc họp kết thúc | Người được hỏi (Hoàng) không hiểu ý và phải hỏi lại |
-| Tách câu gộp 3–4 ý thành 1 câu chính + probe riêng | Câu gộp khiến trả lời chung chung hoặc phải hỏi lại (Hoàng, Hiếu) |
-| Bỏ "Theo bạn sẽ để lại hậu quả gì?", luôn Anchor "lần gần nhất" trước khi hỏi hậu quả | Câu tương lai cho ra câu trả lời giả định, không phải sự kiện (Hoàng) |
-| Bỏ các câu Có/Không và bình luận chen ngang ("đúng không?", "đây là miscommunication") | Mớm lời và diễn giải thay vì đào hành vi (Hoàng, Hiếu) |
-| Thêm probe: "Lúc giao việc, người giao đã chốt rõ ai làm gì và hạn khi nào chưa?" | Lỗi có thể nằm ngay trong lúc họp, không chỉ sau họp (Hoàng) |
-| Thêm probe: "Vì sao đã xác nhận / đã có ghi chú mà vẫn hiểu nhầm hoặc không mở lại? Chuyện này lặp lại mấy lần?" | Bỏ lỡ tín hiệu ở phỏng vấn của Huy và Hiếu |
-| Hỏi câu tuyển người (recruitment check) riêng ở đầu buổi | Hiếu và Hoàng bỏ sót bước này |
+| TODO | TODO |
 
-## 4. Practice Reflection
+## 4. Insight Summary
+
+*Kết quả của 3 cuộc phỏng vấn với người ngoài nhóm. Chưa đủ để kết luận "validated".*
+
+### 4.1 Bảng gom insight
+
+| Thành viên | Người dùng đã nói hoặc làm gì? (nguyên văn) | Nhóm hiểu điều đó nghĩa là gì? | Với giả thuyết: ủng hộ / bác bỏ / chưa rõ |
+|---|---|---|---|
+| Hiếu (P1) | *"họp xong thì mọi người out chứ không ai nói với ai là cần phải làm điều gì cụ thể."* Rồi: *"Hôm sau mình nhắn nhóm hỏi lại khi nào hết hạn thì mới biết là vào thứ Sáu."* | Việc và hạn không được chốt rõ lúc kết thúc họp, user phải hỏi lại sau | Ủng hộ A |
+| Hiếu (P1) | *"Có bạn trong nhóm viết biên bản vào group chat nhưng trông rất dài và thường không ai muốn đọc cả."* | Biên bản có tồn tại nhưng dài nên bị bỏ qua, user dùng ghi chú riêng | Ủng hộ B; làm yếu giả định "có biên bản là đủ" |
+| Hoàng (P2) | *"Thật ra có một số cái là mình cũng không rõ là khi nào mới là hạn ấy, lúc đấy mình cũng quên mất không hỏi lại leader."* (01:50) | Hạn có thể không được nói rõ ngay trong lúc họp; user không hỏi lại | Ủng hộ A (barrier nằm trong lúc họp) |
+| Hoàng (P2) | *"Hôm gần nhất thì không có bạn ạ."* (03:22, nói về việc có người ghi lại không) | Họp nhanh/đột xuất thì không có biên bản nào | Ủng hộ A; B không áp dụng được ở buổi này |
+| Huy (P3) | *"Sau buổi họp mình mở lại tin nhắn đó đúng một lần... Thì sau đó tin nhắn bị trôi nên mình không mở lại nữa."* | Dù đã có tóm tắt ngắn, nó chỉ được mở một lần rồi trôi; sát hạn mới phát hiện hai người hiểu nhầm phần số liệu (mất ~20 phút tìm lại, ~2 tiếng làm bù) | Ủng hộ B ở dạng "có nhưng không dùng"; làm yếu giả định "tạo biên bản đầy đủ là đủ" |
+
+### 4.2 Đối chiếu nhanh
+
+1. **Lặp lại ở ≥2 người:** (a) có sự cố làm trùng hoặc làm bù tốn khoảng 2 tiếng (Hiếu, Huy); (b) biên bản/tóm tắt có sẵn nhưng không được dùng đúng cách (Hiếu, Huy); (c) tự ghi hoặc tự nhớ riêng thay vì dựa vào biên bản (Hiếu, Hoàng).
+2. **Được ủng hộ:** A (việc/hạn không được chốt rõ): Hiếu, Hoàng. B (có thông tin nhưng không dùng): Hiếu, Huy. **Chưa ai bác bỏ** giả thuyết nào, nhưng cũng chỉ có 3 người cùng nhóm tuổi học viên.
+3. **Bất ngờ:** không phải ai cũng có biên bản (Hoàng); biên bản ngắn kiểu tóm tắt Zalo vẫn không ngăn được hiểu nhầm (Huy); lỗi có thể nằm ngay trong lúc giao việc miệng.
+4. **Vẫn chỉ là giả định:** tần suất thật của sự cố; chi phí khi ở môi trường đi làm; người dùng có dùng và tin một danh sách việc do AI tạo hay không (chưa hề được hỏi, vì không cho xem solution).
+
+### 4.3 Insight Summary
+
+1. **Việc và hạn thường không được chốt rõ khi họp kết thúc, nên người nhận việc phải tự nhớ hoặc hỏi lại.** *"họp xong thì mọi người out chứ không ai nói với ai là cần phải làm điều gì cụ thể."* (Hiếu, P1) · *"...lúc đấy mình cũng quên mất không hỏi lại leader."* (Hoàng, P2)
+2. **Có biên bản chưa đủ: biên bản dài hoặc tin nhắn dễ trôi thì không ai dùng lại.** *"...trông rất dài và thường không ai muốn đọc cả."* (Hiếu, P1) · *"...tin nhắn bị trôi nên mình không mở lại nữa."* (Huy, P3)
+3. **Hậu quả thật nhưng ở mức vài tiếng, không phải thảm họa.** Làm trùng hoặc làm bù mất khoảng 2 tiếng (Hiếu, P1: *"mất khoảng 2 tiếng và kết quả là bị làm trùng"*; Huy, P3: hai bạn thức thêm gần 2 tiếng).
+
+**Giả thuyết của nhóm: chưa đủ bằng chứng.** Pain (quên/hiểu nhầm việc và hạn sau họp) xuất hiện ở cả 3 người, nhưng chỉ 3 cuộc phỏng vấn nên chưa thể kết luận. Giả định "chỉ cần tạo biên bản đầy đủ là đủ" bị làm yếu đi.
+
+**Ẩn số còn lại:** (1) Sự cố xảy ra thường xuyên cỡ nào và có tốn hơn vài tiếng không? (2) Người dùng có mở và tin một danh sách việc ngắn, có người chịu trách nhiệm, thay vì một biên bản dài? (3) Trưởng nhóm và người viết biên bản (actor khác) có cùng pain không? Cần hỏi thêm hoặc thử ở Day 19.
+
+## 5. Reflection
 
 ### Đỗ Minh Hiếu – 2A202603402
 
 *(Bản nháp dựa trên transcript của chính lượt phỏng vấn này, có sự hỗ trợ của Claude; Hiếu cần nghe lại bản ghi và sửa cho đúng cảm nhận của mình. Xem AI Support Log.)*
 
-1. **Câu hỏi nào giúp user kể một tình huống cụ thể?** Câu hỏi "lần gần nhất sau một buổi họp mà ông hoặc ai đó không biết phải làm gì, quên deadline hay làm sai việc thì nhóm xử lý thế nào và hậu quả gì?" giúp user kể việc tuần trước hai người cùng làm phần số liệu vì ai cũng tưởng người kia chưa làm, mất khoảng 2 tiếng. Câu mở đầu về buổi họp gần nhất cũng cho ra chi tiết cụ thể: họp 40 phút trên Meet, 4 người, họp xong không ai nói ai làm gì.
-2. **Chỗ nào cần làm tốt hơn?** (a) Có câu gộp nhiều ý và có phần Có/Không ("Ông có ghi lại ở đâu hay có ai nhắn cho ông không?"). (b) Chen nhận xét của mình ("Ây da… cái này gọi là miscommunication") thay vì hỏi tiếp. (c) Bỏ lỡ tín hiệu: user nói có bạn ghi vào Google Doc nhưng không mở, mình không hỏi vì sao không mở. (d) Kết thúc sớm sau câu về biên bản, chưa hỏi mở lại bao nhiêu lần và ghi chú riêng của user gồm những gì.
-3. **Nhóm đã sửa Conversation Guide ở đâu và vì sao?** Xem bảng ở mục 3: đổi story opener sang thì quá khứ, tách câu gộp, bỏ câu tương lai và câu Có/Không, thêm probe về việc chốt việc/hạn trong lúc họp và probe "vì sao đã có ghi chú mà vẫn không dùng". Lý do: các lỗi này xuất hiện trong cả ba cuộc phỏng vấn của nhóm.
+1. **Qua cuộc phỏng vấn, mình nhìn ra điều gì mới về người dùng hoặc về giả thuyết?** Mình thấy biên bản không phải chỗ nghẽn: nhóm của user vẫn có người viết biên bản trong group chat và ghi vào Google Doc, nhưng user *"lướt qua đúng phần của mình"* và *"không mở"* Google Doc. Giả thuyết ban đầu (có biên bản là đủ để mọi người biết việc và hạn) bị làm yếu đi; ủng hộ hơn là Pain B (có thông tin nhưng không dùng). Hậu quả có thật nhưng nhỏ: làm trùng phần số liệu, mất khoảng 2 tiếng.
+2. **Câu hỏi nào đã giúp người dùng kể một tình huống cụ thể? Chỗ nào mình đã dẫn dắt hoặc bỏ lỡ tín hiệu?** Câu giúp nhất là câu hỏi lần gần nhất có người không biết phải làm gì, quên deadline hay làm sai việc; nó cho ra câu chuyện làm trùng 2 tiếng. Chỗ mình dẫn dắt: có câu gộp nhiều ý và Có/Không ("có ghi lại ở đâu hay có ai nhắn cho ông không?"), và chen nhận xét "Ây da… miscommunication" thay vì hỏi tiếp. Chỗ bỏ lỡ tín hiệu: user nói có bạn ghi vào Google Doc nhưng không mở, mình không hỏi vì sao không mở; và dừng sớm sau câu về biên bản, chưa hỏi mở lại mấy lần.
+3. **Nếu phỏng vấn lại, mình sẽ đổi gì: hỏi ai, hỏi gì?** Hỏi ai: thêm một người ở vai trưởng nhóm hoặc người viết biên bản, vì họ có thể có pain khác người nhận việc. Hỏi gì: mỗi lượt một câu ngắn, bỏ câu Có/Không; thêm câu "Vì sao bạn không mở Google Doc đó?" và "Ghi chú riêng của bạn gồm những gì?".
 
 ### Lê Văn Hoàng – 2A202603357
 
@@ -108,12 +177,12 @@ Bản đầy đủ (v1, sau 3 cuộc phỏng vấn): [conversation-guide.md](con
    - **Hỏi ai:** Hỏi thêm trực tiếp người làm nhóm trưởng( hoặc thành viên nhận việc) để thấy rõ công sức theo dõi tiến độ.
    - **Hỏi gì:** Hỏi thêm "Vì sao đã thả tim xác nhận phần việc của mình mà vẫn bị hiểu nhầm?"
 
-## 5. AI Support Log
+## 6. AI Support Log
 
 - Claude (Claude Code) hỗ trợ Hiếu: giải thích cấu trúc bài lab, gợi ý cách chuyển solution directive thành capability trung tính, tạo khung repo/checklist.
 - Hiếu tự viết capability trung tính (Chặng 1); Claude chỉ nhận xét và gợi ý hướng sửa.
 - Claude KHÔNG tạo dữ liệu phỏng vấn hay quote. Interview Record và các quote của Hiếu được trích từ transcript thật (`interview/2A202603402-transcript.md`, từ bản ghi `interview/2A202603402-recording.m4a`).
-- Hiếu nhờ Claude soạn nháp phần Problem Hypothesis Brief (mục Evidence, chốt giả thuyết, Parking Lot), Conversation Guide v1 và Practice Reflection sau đó tự kiểm tra lại. Claude cũng merge hai nhánh của Hoàng và Huy vào main, giữ nguyên nội dung của hai bạn.
+- Hiếu nhờ Claude soạn nháp phần Problem Hypothesis Brief (mục Evidence, chốt giả thuyết, Parking Lot), Conversation Guide v1 và Practice Reflection sau đó tự kiểm tra lại. Claude cũng merge hai nhánh của Hoàng và Huy vào main, giữ nguyên nội dung của hai bạn. Claude cũng soạn nháp Insight Summary (mục 4) và viết lại Reflection của Hiếu theo câu hỏi mới của Chặng 4, từ ba bản Interview Record và transcript thật của nhóm; bảng và nhận định cần cả nhóm rà soát lại.
 - Antigravity hỗ trợ Hoàng (`2A202603357`): chép lời nguyên văn sang `interview/2A202603357-transcript.md`, tổng hợp facts & exact quotes từ file ghi âm thật (`interview/2A202603357-recording.m4a`) vào `interview/2A202603357-notes.md` và gợi ý nháp Practice Reflection để Hoàng rà soát lại. Toàn bộ dữ kiện, câu nói trích dẫn và lỗi phỏng vấn đều lấy từ bản thu âm thực tế, không tự bịa dữ liệu.
 - Điểm AI hời hợt/sai và cách nhóm sửa: Ban đầu khung câu hỏi nháp (Câu 1: *“họp xong chuyện gì xảy ra tiếp theo?”* và các câu ghép nhiều vế do AI hỗ trợ soạn ở v0) nghe trên giấy có vẻ ổn nhưng khi Hoàng mang đi hỏi thật thì người nghe bị khựng lại hỏi *“tức là sao bạn nhỉ?”*; nhóm đã phát hiện qua thực hành và tách lại thành câu ngắn, cụ thể hơn ở bản Conversation Guide cuối.
 - Nguyễn Quang Huy: sử dụng Gemini để tổng hợp yêu cầu từng chặng của bài lab, dùng AI để diễn đạt ý đầy đủ hơn.
