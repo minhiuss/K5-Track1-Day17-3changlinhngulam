@@ -18,7 +18,7 @@
 
 **Interviewee:** Ờ, lần gần nhất là tối hôm trước nộp bài nhóm mình mới phát hiện hai bạn hiểu nhầm phần tổng hợp số liệu của họ thì mỗi người tưởng người kia làm thì ờ cả hai mất khoảng ờ cả hai bị mất khoảng 20 phút lội lại tin nhắn cũ, gọi và chốt lại ờ rồi hai người bạn đó phải thức đến thức thêm gần 2 tiếng buổi tối để làm bù cho kịp sáng mai nộp.
 
-**Interviewer:** Ừm, câu hỏi cuối cùng là buổi họp gần nhất đó thì có ai ghi lại biên bản hoặc ghi chú không? Và nếu có thì ai làm và sau đó thì bạn đã mở lại và đọc nó bao nhiêu lần và và vào lúc nào?
+**Interviewer:** Ừm, câu hỏi cuối cùng là buổi họp gần nhất đó thì có ai ghi lại biên bản hoặc ghi chú không? Và nếu có thì ai làm và sau đó thì bạn đã mở lại và đọc nó bao nhiêu lần và vào lúc nào?
 
 **Interviewee:** Ờ, nhóm không làm file biên bản dài mà chỉ có nhóm trưởng nhắn tóm tắt ngắn vào Zalo. Ờ, sau buổi họp mình mở lại tin nhắn đó đúng một lần. Lúc đó là bắt đầu làm phần việc của mình để check lại các đầu mục. Ờ, thì sau đó tin nhắn bị trôi nên mình không mở lại nữa.
 
