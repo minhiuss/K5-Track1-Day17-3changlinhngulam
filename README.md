@@ -40,7 +40,19 @@ TODO (sau khi phỏng vấn và chỉnh sửa: Big 3, tiêu chí tuyển, lời 
    - **Tách câu gộp nhiều ý (Câu 2, 3, 4) thành 1 câu chính ngắn + các probe lẻ:** Tránh đọc một mạch 3–4 câu hỏi nhỏ khiến người được hỏi trả lời chung chung bằng chữ *“thường xuyên / đôi khi”*; bổ sung nhắc nhở bắt buộc dùng **Anchor** (*“Lần gần nhất chuyện đó xảy ra cụ thể là hôm nào, đã phải xử lý ra sao?”*) trước khi hỏi về hậu quả, tuyệt đối không hỏi *“Theo bạn sẽ để lại hậu quả gì?”*.
    - **Bổ sung probe kiểm tra độ rõ ràng ngay trong lúc họp:** Thêm probe *“Lúc giao việc trong buổi họp đó, người giao đã chốt rõ những thông tin gì (ai làm, hạn cụ thể khi nào)?”*, vì phỏng vấn cho thấy gốc rễ quên hạn có thể nằm ngay từ lúc họp chưa chốt deadline rõ ràng chứ không chỉ do thiếu biên bản sau họp.
 
-(TODO: phần của thành viên 3)
+### Nguyễn Quang Huy – 2A202603768
+
+1. **Qua cuộc phỏng vấn, mình nhìn ra điều gì mới về người dùng hoặc về giả thuyết?**
+   - Nhóm người dùng không cần một file biên bản dài; họ chỉ nhắn tóm tắt vài gạch đầu dòng vào Zalo rồi thả tim xác nhận.
+   - Dù đã có tin nhắn tóm tắt, sự cố vẫn xảy ra vì tin nhắn nhanh bị trôi và user chỉ mở lại đúng 1 lần lúc bắt đầu làm, dẫn đến hai bạn hiểu nhầm phần tổng hợp số liệu và sát hạn mới phát hiện. Điều này ủng hộ giả thuyết về thông tin bị trôi/thiếu kiểm tra chéo, nhưng làm yếu giả định rằng chỉ cần tạo "biên bản đầy đủ" là đủ giải quyết.
+
+2. **Câu hỏi nào đã giúp người dùng kể một tình huống cụ thể? Chỗ nào mình đã dẫn dắt hoặc bỏ lỡ tín hiệu?**
+   - **Hiệu quả:** Câu 3 (*lần gần nhất có người không chắc việc*) mở ra câu chuyện thật có hậu quả rõ (mất 20 phút tìm tin nhắn cũ và gọi họp lại, 2 bạn thức thêm gần 2 tiếng làm bù); Câu 4 (*mở lại ghi chú bao nhiêu lần*) cho thấy rõ thực tế tin nhắn bị trôi.
+   - **Bỏ lỡ tín hiệu:** Bỏ lỡ cơ hội hỏi kỹ hơn khi user nhắc vụ 2 bạn hiểu nhầm số liệu (chưa hỏi thêm vì sao đã thả tim xác nhận trên Zalo mà vẫn hiểu nhầm, và tình huống này lặp lại bao nhiêu lần).
+
+3. **Nếu phỏng vấn lại, mình sẽ đổi gì: hỏi ai, hỏi gì?**
+   - **Hỏi ai:** Hỏi thêm trực tiếp người làm nhóm trưởng( hoặc thành viên nhận việc) để thấy rõ công sức theo dõi tiến độ.
+   - **Hỏi gì:** Hỏi thêm "Vì sao đã thả tim xác nhận phần việc của mình mà vẫn bị hiểu nhầm?"
 
 ## 5. AI Support Log
 
@@ -49,3 +61,4 @@ TODO (sau khi phỏng vấn và chỉnh sửa: Big 3, tiêu chí tuyển, lời 
 - Claude KHÔNG tạo dữ liệu phỏng vấn, quote hay reflection.
 - Antigravity hỗ trợ Hoàng (`2A202603357`): chép lời nguyên văn sang `interview/2A202603357-transcript.md`, tổng hợp facts & exact quotes từ file ghi âm thật (`interview/2A202603357-recording.m4a`) vào `interview/2A202603357-notes.md` và gợi ý nháp Practice Reflection để Hoàng rà soát lại. Toàn bộ dữ kiện, câu nói trích dẫn và lỗi phỏng vấn đều lấy từ bản thu âm thực tế, không tự bịa dữ liệu.
 - Điểm AI hời hợt/sai và cách nhóm sửa: Ban đầu khung câu hỏi nháp (Câu 1: *“họp xong chuyện gì xảy ra tiếp theo?”* và các câu ghép nhiều vế do AI hỗ trợ soạn ở v0) nghe trên giấy có vẻ ổn nhưng khi Hoàng mang đi hỏi thật thì người nghe bị khựng lại hỏi *“tức là sao bạn nhỉ?”*; nhóm đã phát hiện qua thực hành và tách lại thành câu ngắn, cụ thể hơn ở bản Conversation Guide cuối.
+- Nguyễn Quang Huy: sử dụng Gemini để tổng hợp yêu cầu từng chặng của bài lab, dùng AI để diễn đạt ý đầy đủ hơn.

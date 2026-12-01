@@ -4,4 +4,4 @@
 |---|---|
 | Đỗ Minh Hiếu | 2A202603402 |
 | Lê Văn Hoàng | 2A202603357 |
-| (TODO: thành viên 3) | (TODO) |
+| Nguyễn Quang Huy | 2A202603768 |
