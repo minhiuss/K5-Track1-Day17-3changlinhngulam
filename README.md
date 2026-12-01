@@ -102,11 +102,9 @@ Chúng tôi cần nói chuyện với người đã **họp nhóm (học hoặc 
 - Nói ít, nghe nhiều, ghi facts trước, diễn giải sau; ghi lại ít nhất một exact quote.
 - Ghi tên và cách liên lạc người được phỏng vấn (họ thử prototype ở Day 19).
 
-### Lịch sử chỉnh sửa (điền sau phỏng vấn)
+### Lịch sử chỉnh sửa (sau phỏng vấn)
 
-| Sửa gì | Vì sao |
-|---|---|
-| TODO | TODO |
+Xem bản v1 đã chỉnh sửa và bảng chi tiết các thay đổi sau 3 cuộc phỏng vấn tại [conversation-guide.md](conversation-guide.md).
 
 ## 4. Insight Summary
 
@@ -149,17 +147,18 @@ Chúng tôi cần nói chuyện với người đã **họp nhóm (học hoặc 
 
 ### Lê Văn Hoàng – 2A202603357
 
-1. **Câu hỏi giúp user kể tình huống cụ thể:**
-   - Hiệu quả nhất là pha phản xạ **Anchor** ở Câu 4 (`03:27`: *“Cái hôm gần nhất, cái hôm gần nhất đi!”*) khi P2 bắt đầu trả lời chung chung (*“tùy hôm có người ghi, có hôm họp nhanh…”*), nhờ đó chốt được sự thật cụ thể là buổi họp Build Phase gần nhất **không hề có ai ghi biên bản**.
-   - Ngoài ra, Câu 2 và Câu 3 đã giúp P2 bộc lộ hai chi tiết thực tế quan trọng: bạn chỉ tự nhớ trong đầu không ghi chép ra ngoài, và ngay trong lúc họp **deadline nhiều khi không được nêu (state) rõ ràng** nên rời họp là quên hỏi lại leader.
-2. **Chỗ cần làm tốt hơn ở lần phỏng vấn thật:**
-   - **Đặt câu hỏi giả định/tương lai làm lệch dữ liệu sang suy đoán (`02:52`):** Khi P2 đang kể chuyện thường quên hạn ở Câu 3, mình lại hỏi *“Theo bạn thấy thì đấy **sẽ** để lại hậu quả gì?”*, khiến P2 trả lời bằng câu giả định (*“**sẽ** ảnh hưởng tiến độ… **sẽ** bị khiển trách”*) thay vì kể lại một lần trễ hạn thực tế đã xảy ra và mất bao lâu để khắc phục.
-   - **Hỏi câu đánh giá/dẫn dắt Có–Không (`01:15` & `01:55`):** Hỏi *“Buổi họp đó ok chứ? Thành công như mong đợi chứ?”* làm người nghe bối rối hỏi ngược lại (*“Ok tức là thế nào nhỉ?”*), và câu *“Tức là bạn không cần phải ghi lại đúng không?”* hơi mớm lời xác nhận thay vì hỏi mở.
-   - **Đọc câu hỏi gộp nhiều vế & kết thúc sớm (03:36):** Đọc liền 3–4 ý trong một lượt hỏi làm người nghe phải hỏi lại nghĩa cụm *“chuyện gì sẽ xảy ra tiếp theo”* (`00:49`), đồng thời bỏ lỡ cơ hội dùng probe đào sâu vào lần gần nhất P2 bị khiển trách. Ngoài ra cần xin phép trước khi bấm thu âm và hỏi rõ câu *Recruitment check* đầu buổi.
-3. **Nhóm đã sửa Conversation Guide ở đâu và vì sao:**
-   - **Sửa Câu 1 (Story opener):** Bỏ cụm mơ hồ dùng thì tương lai *“họp xong thì chuyện gì xảy ra tiếp theo?”*, đổi thành câu quá khứ neo thẳng vào cuối buổi họp: *“Lúc buổi họp đó kết thúc, cả nhóm đã chốt các việc cần làm tiếp theo như thế nào?”* (vì thực tế P2 không hiểu ý và phải hỏi lại ở `00:49`).
-   - **Tách câu gộp nhiều ý (Câu 2, 3, 4) thành 1 câu chính ngắn + các probe lẻ:** Tránh đọc một mạch 3–4 câu hỏi nhỏ khiến người được hỏi trả lời chung chung bằng chữ *“thường xuyên / đôi khi”*; bổ sung nhắc nhở bắt buộc dùng **Anchor** (*“Lần gần nhất chuyện đó xảy ra cụ thể là hôm nào, đã phải xử lý ra sao?”*) trước khi hỏi về hậu quả, tuyệt đối không hỏi *“Theo bạn sẽ để lại hậu quả gì?”*.
-   - **Bổ sung probe kiểm tra độ rõ ràng ngay trong lúc họp:** Thêm probe *“Lúc giao việc trong buổi họp đó, người giao đã chốt rõ những thông tin gì (ai làm, hạn cụ thể khi nào)?”*, vì phỏng vấn cho thấy gốc rễ quên hạn có thể nằm ngay từ lúc họp chưa chốt deadline rõ ràng chứ không chỉ do thiếu biên bản sau họp.
+1. **Qua cuộc phỏng vấn, mình nhìn ra điều gì mới về người dùng hoặc về giả thuyết?**
+   - Trái với hình dung nhóm nào họp xong cũng có ghi chú chung, ở các buổi họp nhanh hoặc bất ngờ (như buổi họp Build Phase gần nhất của P2), **không hề có ai ghi biên bản** và người nhận việc hoàn toàn tự nhớ trong đầu.
+   - Gốc rễ quên hạn không chỉ nằm ở việc không ghi chép sau họp, mà ngay **trong lúc họp deadline nhiều khi không được leader nêu (state) rõ ràng** và thành viên cũng quên hỏi lại. Điều này ủng hộ **Pain Hypothesis A** (barrier nằm ngay trong lúc họp), đồng thời làm yếu giả định ngầm của solution rằng chỉ cần chép lời/tóm tắt lại cuộc họp là tự khắc có đủ người phụ trách và hạn chót.
+
+2. **Câu hỏi nào đã giúp người dùng kể một tình huống cụ thể? Chỗ nào mình đã dẫn dắt hoặc bỏ lỡ tín hiệu?**
+   - **Hiệu quả:** Pha phản xạ **Anchor** ở Câu 4 (`03:27`: *“Cái hôm gần nhất, cái hôm gần nhất đi!”*) khi P2 trả lời chung chung (*“tùy hôm có người ghi…”*) đã kéo về đúng sự thật của buổi gần nhất là không có biên bản; Câu 2 và Câu 3 giúp bộc lộ thói quen tự nhớ trong đầu và việc deadline không được nêu rõ lúc họp.
+   - **Dẫn dắt & đặt câu giả định:** Ở `02:52`, hỏi *“Theo bạn thấy thì đấy **sẽ** để lại hậu quả gì?”* khiến P2 trả lời bằng suy đoán tương lai (*“**sẽ** ảnh hưởng tiến độ… **sẽ** bị khiển trách”*) thay vì kể một sự cố quá khứ cụ thể; ở `01:15` & `01:55` hỏi câu đánh giá/Có–Không (*“Buổi họp đó ok chứ?”*, *“Tức là bạn không cần ghi lại đúng không?”*) và đọc câu gộp nhiều vế làm P2 phải hỏi lại nghĩa cụm *“chuyện gì xảy ra tiếp theo”* (`00:49`).
+   - **Bỏ lỡ tín hiệu:** Khi P2 nhắc chuyện *“quên mất không hỏi lại leader”* và *“bị khiển trách”*, mình kết thúc hơi sớm (`03:36`) nên chưa đào sâu được lần gần nhất P2 bị khiển trách đã xử lý ra sao và mất bao lâu; đầu buổi cũng chưa hỏi riêng câu *Recruitment check* và bấm thu âm trước câu xin phép.
+
+3. **Nếu phỏng vấn lại, mình sẽ đổi gì: hỏi ai, hỏi gì?**
+   - **Hỏi ai:** Hỏi thêm trực tiếp **leader / trưởng nhóm** của các buổi họp nhanh để đối chiếu vì sao lúc giao việc chưa chốt hạn rõ và họ theo dõi tiến độ thế nào khi không có biên bản.
+   - **Hỏi gì:** Đổi Story opener sang câu quá khứ neo vào lúc kết thúc họp (*“Lúc buổi họp đó kết thúc, cả nhóm đã chốt các việc cần làm tiếp theo như thế nào?”*); tách mỗi lượt chỉ hỏi một ý ngắn; bắt buộc **Anchor** vào *“Lần gần nhất chuyện đó xảy ra thực tế là hôm nào, bạn đã làm gì và mất bao lâu?”* (bỏ hẳn câu *“Theo bạn sẽ để lại hậu quả gì?”*); và thêm probe *“Lúc giao việc trong họp, người giao đã chốt rõ ai làm và hạn khi nào chưa?”*.
 
 ### Nguyễn Quang Huy – 2A202603768
 
