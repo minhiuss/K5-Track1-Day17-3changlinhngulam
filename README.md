@@ -143,8 +143,6 @@ Chúng tôi cần nói chuyện với người đã **họp nhóm (học hoặc 
 
 ### Đỗ Minh Hiếu – 2A202603402
 
-*(Bản nháp dựa trên transcript của chính lượt phỏng vấn này, có sự hỗ trợ của Claude; Hiếu cần nghe lại bản ghi và sửa cho đúng cảm nhận của mình. Xem AI Support Log.)*
-
 1. **Qua cuộc phỏng vấn, mình nhìn ra điều gì mới về người dùng hoặc về giả thuyết?** Mình thấy biên bản không phải chỗ nghẽn: nhóm của user vẫn có người viết biên bản trong group chat và ghi vào Google Doc, nhưng user *"lướt qua đúng phần của mình"* và *"không mở"* Google Doc. Giả thuyết ban đầu (có biên bản là đủ để mọi người biết việc và hạn) bị làm yếu đi; ủng hộ hơn là Pain B (có thông tin nhưng không dùng). Hậu quả có thật nhưng nhỏ: làm trùng phần số liệu, mất khoảng 2 tiếng.
 2. **Câu hỏi nào đã giúp người dùng kể một tình huống cụ thể? Chỗ nào mình đã dẫn dắt hoặc bỏ lỡ tín hiệu?** Câu giúp nhất là câu hỏi lần gần nhất có người không biết phải làm gì, quên deadline hay làm sai việc; nó cho ra câu chuyện làm trùng 2 tiếng. Chỗ mình dẫn dắt: có câu gộp nhiều ý và Có/Không ("có ghi lại ở đâu hay có ai nhắn cho ông không?"), và chen nhận xét "Ây da… miscommunication" thay vì hỏi tiếp. Chỗ bỏ lỡ tín hiệu: user nói có bạn ghi vào Google Doc nhưng không mở, mình không hỏi vì sao không mở; và dừng sớm sau câu về biên bản, chưa hỏi mở lại mấy lần.
 3. **Nếu phỏng vấn lại, mình sẽ đổi gì: hỏi ai, hỏi gì?** Hỏi ai: thêm một người ở vai trưởng nhóm hoặc người viết biên bản, vì họ có thể có pain khác người nhận việc. Hỏi gì: mỗi lượt một câu ngắn, bỏ câu Có/Không; thêm câu "Vì sao bạn không mở Google Doc đó?" và "Ghi chú riêng của bạn gồm những gì?".
