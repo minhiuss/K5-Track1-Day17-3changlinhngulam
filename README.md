@@ -26,11 +26,26 @@ TODO (sau khi phỏng vấn và chỉnh sửa: Big 3, tiêu chí tuyển, lời 
 2. Chỗ cần làm tốt hơn ở lần phỏng vấn thật: TODO
 3. Nhóm đã sửa Conversation Guide ở đâu và vì sao: TODO
 
-(TODO: phần của thành viên 2 và 3)
+### Lê Văn Hoàng – 2A202603357
+
+1. **Câu hỏi giúp user kể tình huống cụ thể:**
+   - Hiệu quả nhất là pha phản xạ **Anchor** ở Câu 4 (`03:27`: *“Cái hôm gần nhất, cái hôm gần nhất đi!”*) khi P2 bắt đầu trả lời chung chung (*“tùy hôm có người ghi, có hôm họp nhanh…”*), nhờ đó chốt được sự thật cụ thể là buổi họp Build Phase gần nhất **không hề có ai ghi biên bản**.
+   - Ngoài ra, Câu 2 và Câu 3 đã giúp P2 bộc lộ hai chi tiết thực tế quan trọng: bạn chỉ tự nhớ trong đầu không ghi chép ra ngoài, và ngay trong lúc họp **deadline nhiều khi không được nêu (state) rõ ràng** nên rời họp là quên hỏi lại leader.
+2. **Chỗ cần làm tốt hơn ở lần phỏng vấn thật:**
+   - **Đặt câu hỏi giả định/tương lai làm lệch dữ liệu sang suy đoán (`02:52`):** Khi P2 đang kể chuyện thường quên hạn ở Câu 3, mình lại hỏi *“Theo bạn thấy thì đấy **sẽ** để lại hậu quả gì?”*, khiến P2 trả lời bằng câu giả định (*“**sẽ** ảnh hưởng tiến độ… **sẽ** bị khiển trách”*) thay vì kể lại một lần trễ hạn thực tế đã xảy ra và mất bao lâu để khắc phục.
+   - **Hỏi câu đánh giá/dẫn dắt Có–Không (`01:15` & `01:55`):** Hỏi *“Buổi họp đó ok chứ? Thành công như mong đợi chứ?”* làm người nghe bối rối hỏi ngược lại (*“Ok tức là thế nào nhỉ?”*), và câu *“Tức là bạn không cần phải ghi lại đúng không?”* hơi mớm lời xác nhận thay vì hỏi mở.
+   - **Đọc câu hỏi gộp nhiều vế & kết thúc sớm (03:36):** Đọc liền 3–4 ý trong một lượt hỏi làm người nghe phải hỏi lại nghĩa cụm *“chuyện gì sẽ xảy ra tiếp theo”* (`00:49`), đồng thời bỏ lỡ cơ hội dùng probe đào sâu vào lần gần nhất P2 bị khiển trách. Ngoài ra cần xin phép trước khi bấm thu âm và hỏi rõ câu *Recruitment check* đầu buổi.
+3. **Nhóm đã sửa Conversation Guide ở đâu và vì sao:**
+   - **Sửa Câu 1 (Story opener):** Bỏ cụm mơ hồ dùng thì tương lai *“họp xong thì chuyện gì xảy ra tiếp theo?”*, đổi thành câu quá khứ neo thẳng vào cuối buổi họp: *“Lúc buổi họp đó kết thúc, cả nhóm đã chốt các việc cần làm tiếp theo như thế nào?”* (vì thực tế P2 không hiểu ý và phải hỏi lại ở `00:49`).
+   - **Tách câu gộp nhiều ý (Câu 2, 3, 4) thành 1 câu chính ngắn + các probe lẻ:** Tránh đọc một mạch 3–4 câu hỏi nhỏ khiến người được hỏi trả lời chung chung bằng chữ *“thường xuyên / đôi khi”*; bổ sung nhắc nhở bắt buộc dùng **Anchor** (*“Lần gần nhất chuyện đó xảy ra cụ thể là hôm nào, đã phải xử lý ra sao?”*) trước khi hỏi về hậu quả, tuyệt đối không hỏi *“Theo bạn sẽ để lại hậu quả gì?”*.
+   - **Bổ sung probe kiểm tra độ rõ ràng ngay trong lúc họp:** Thêm probe *“Lúc giao việc trong buổi họp đó, người giao đã chốt rõ những thông tin gì (ai làm, hạn cụ thể khi nào)?”*, vì phỏng vấn cho thấy gốc rễ quên hạn có thể nằm ngay từ lúc họp chưa chốt deadline rõ ràng chứ không chỉ do thiếu biên bản sau họp.
+
+(TODO: phần của thành viên 3)
 
 ## 5. AI Support Log
 
 - Claude (Claude Code) hỗ trợ Hiếu: giải thích cấu trúc bài lab, gợi ý cách chuyển solution directive thành capability trung tính, tạo khung repo/checklist.
 - Hiếu tự viết capability trung tính (Chặng 1, mục 1); Claude chỉ nhận xét và gợi ý hướng sửa.
 - Claude KHÔNG tạo dữ liệu phỏng vấn, quote hay reflection.
-- Điểm AI hời hợt/sai và cách nhóm sửa: TODO (cập nhật sau khi review).
+- Antigravity hỗ trợ Hoàng (`2A202603357`): chép lời nguyên văn sang `interview/2A202603357-transcript.md`, tổng hợp facts & exact quotes từ file ghi âm thật (`interview/2A202603357-recording.m4a`) vào `interview/2A202603357-notes.md` và gợi ý nháp Practice Reflection để Hoàng rà soát lại. Toàn bộ dữ kiện, câu nói trích dẫn và lỗi phỏng vấn đều lấy từ bản thu âm thực tế, không tự bịa dữ liệu.
+- Điểm AI hời hợt/sai và cách nhóm sửa: Ban đầu khung câu hỏi nháp (Câu 1: *“họp xong chuyện gì xảy ra tiếp theo?”* và các câu ghép nhiều vế do AI hỗ trợ soạn ở v0) nghe trên giấy có vẻ ổn nhưng khi Hoàng mang đi hỏi thật thì người nghe bị khựng lại hỏi *“tức là sao bạn nhỉ?”*; nhóm đã phát hiện qua thực hành và tách lại thành câu ngắn, cụ thể hơn ở bản Conversation Guide cuối.
